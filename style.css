@@ -1,0 +1,95 @@
+body {
+  background-color: #000;
+  color: #fff;
+  transition: filter 0.3s ease;
+}
+
+body.theme-inverted {
+  filter: invert(1);
+}
+
+body.theme-inverted #carouselExampleControlsNoTouching2 img,
+body.theme-inverted #carouselExampleControlsNoTouching img {
+  filter: invert(1);
+}
+
+.gif {
+  width: 100%;
+}
+.gif-mobil{
+  display: none;
+    width: 100%;
+  height: auto;
+}
+
+p {
+  padding: 15px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  padding: 15px;
+}
+
+@media(width < 767px) {
+.gif{
+  display: none;
+}
+.gif{
+  display: block; 
+} 
+.btn-primary {
+  background: #e74c3c;
+  color: #fff;
+  font-size: 10px;
+}
+
+.btn-secondary {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 10px;
+  margin-top: 15px;
+}
+}
+
+.carousel-inner{
+  background-color: #000;
+  }
+
+  /* Container */
+.hero {
+  position: relative;
+  width: 100%;
+}
+
+.hero-buttons {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+}
+
+/* Buttons style */
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+}
+
+.card {
+  background-color: #000000;
+  border: none;
+  color: #fff;
+}
